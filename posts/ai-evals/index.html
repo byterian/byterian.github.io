@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64x64.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('theme')
+          var theme =
+            stored === 'light' || stored === 'dark'
+              ? stored
+              : window.matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'dark'
+                : 'light'
+          document.documentElement.classList.toggle('dark', theme === 'dark')
+          document.documentElement.style.colorScheme = theme
+        } catch (e) {}
+      })()
+    </script>
+    <script type="module" crossorigin src="/assets/index-Cm2SxX9N.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-dzCZljdm.css">
+      <title>AI evals are the thing everyone is talking about right now</title>
+    <meta name="description" content="AI evals are the thing everyone is talking about right now" />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Saish Sali" />
+    <link rel="canonical" href="https://byterian.github.io/posts/ai-evals" />
+    <meta property="og:title" content="AI evals are the thing everyone is talking about right now" />
+    <meta property="og:description" content="AI evals are the thing everyone is talking about right now" />
+    <meta property="og:type" content="article" />
+    <meta property="og:image" content="https://byterian.github.io/saish_headshot.jpg" />
+    <meta property="og:image:alt" content="Saish Sali" />
+    <meta property="og:url" content="https://byterian.github.io/posts/ai-evals" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AI evals are the thing everyone is talking about right now" />
+    <meta name="twitter:description" content="AI evals are the thing everyone is talking about right now" />
+    <meta name="twitter:image" content="https://byterian.github.io/saish_headshot.jpg" />
+    <meta name="twitter:image:alt" content="Saish Sali" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Saish Sali","jobTitle":"Senior Software Engineer","worksFor":{"@type":"Organization","name":"Netflix"},"url":"https://byterian.github.io/","image":"https://byterian.github.io/saish_headshot.jpg","sameAs":["https://www.linkedin.com/in/saishsali"],"subjectOf":[{"@type":"BlogPosting","headline":"Democratizing Machine Learning at Netflix: Building the Model Lifecycle Graph","url":"https://netflixtechblog.com/democratizing-machine-learning-at-netflix-building-the-model-lifecycle-graph-5cc6d5828bb1","datePublished":"2026-05-04","author":{"@type":"Person","name":"Saish Sali"}},{"@type":"NewsArticle","headline":"Netflix Introduces ‘Model Lifecycle Graph’ to Scale Enterprise Machine Learning","url":"https://www.infoq.com/news/2026/05/netflix-ml-graph/","datePublished":"2026-05-11"},{"@type":"CreativeWork","name":"Intelligent assignment of virtual machines to compute only or hyper converged nodes","identifier":"US 10,831,525 B2","url":"https://patents.google.com/patent/US10831525B2/en","datePublished":"2020-11-10"},{"@type":"VideoObject","name":"Building the Model Lifecycle Graph","url":"https://www.youtube.com/watch?v=x3n2C7V6NII","description":"Data Streaming Summit 2026 talk on Netflix’s Model Lifecycle Graph.","uploadDate":"2026-10-08"}]}</script>
+    <script>
+      (function () {
+        var configured = "https://byterian.github.io"
+        var base = configured || window.location.origin
+        var path = window.location.pathname.replace(/\/$/, '') || '/'
+        var page = base.replace(/\/$/, '') + (path === '/' ? '/' : path)
+        var image = base.replace(/\/$/, '') + '/saish_headshot.jpg'
+        function setLink(rel, href) {
+          var node = document.querySelector('link[rel="' + rel + '"]')
+          if (!node) {
+            node = document.createElement('link')
+            node.setAttribute('rel', rel)
+            document.head.appendChild(node)
+          }
+          node.setAttribute('href', href)
+        }
+        function setMeta(selector, attr, value) {
+          var node = document.querySelector(selector)
+          if (node) node.setAttribute(attr, value)
+        }
+        setLink('canonical', page)
+        setMeta('meta[property="og:url"]', 'content', page)
+        if (!document.querySelector('meta[property="og:url"]')) {
+          var ogUrl = document.createElement('meta')
+          ogUrl.setAttribute('property', 'og:url')
+          ogUrl.setAttribute('content', page)
+          document.head.appendChild(ogUrl)
+        }
+        setMeta('meta[property="og:image"]', 'content', image)
+        setMeta('meta[name="twitter:image"]', 'content', image)
+        var ld = document.querySelector('script[type="application/ld+json"]')
+        if (ld) {
+          try {
+            var data = JSON.parse(ld.textContent || '{}')
+            data.url = base.replace(/\/$/, '') + '/'
+            data.image = image
+            ld.textContent = JSON.stringify(data)
+          } catch (e) {}
+        }
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
