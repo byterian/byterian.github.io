@@ -31,7 +31,7 @@
     <link rel="stylesheet" crossorigin href="/assets/index-dzCZljdm.css">
       <title>Saish Sali — Senior Software Engineer at Netflix</title>
     <meta name="description" content="Saish Sali is a Senior Software Engineer at Netflix, building AI observability, evals, distributed systems, and data infrastructure." />
-    <meta name="robots" content="index, follow" />
+    <meta name="robots" content="noindex, follow" />
     <meta name="author" content="Saish Sali" />
     <link rel="canonical" href="https://byterian.github.io/" />
     <meta property="og:title" content="Saish Sali — Senior Software Engineer at Netflix" />
@@ -50,8 +50,11 @@
       (function () {
         var configured = "https://byterian.github.io"
         var base = configured || window.location.origin
-        var path = window.location.pathname.replace(/\/$/, '') || '/'
-        var page = base.replace(/\/$/, '') + (path === '/' ? '/' : path)
+        var path = window.location.pathname || '/'
+        if (path !== '/' && path.slice(-1) !== '/' && !/\.[A-Za-z0-9]+$/.test(path)) {
+          path += '/'
+        }
+        var page = base.replace(/\/$/, '') + path
         var image = base.replace(/\/$/, '') + '/saish_headshot.jpg'
         function setLink(rel, href) {
           var node = document.querySelector('link[rel="' + rel + '"]')
