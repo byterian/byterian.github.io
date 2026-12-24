@@ -29,29 +29,33 @@
     </script>
     <script type="module" crossorigin src="/assets/index-Cm2SxX9N.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-dzCZljdm.css">
-      <title>AI evals are the thing everyone is talking about right now</title>
-    <meta name="description" content="AI evals are the thing everyone is talking about right now" />
+      <title>AI evals are the thing everyone is talking about right now | Saish Sali</title>
+    <meta name="description" content="An eval is a test for an AI agent that runs a task, possibly with tools and multiple steps, then checks whether the agent did the right thing, using offline suites, online production traces, and a loop that turns failures into new tests." />
     <meta name="robots" content="index, follow" />
     <meta name="author" content="Saish Sali" />
-    <link rel="canonical" href="https://byterian.github.io/posts/ai-evals" />
-    <meta property="og:title" content="AI evals are the thing everyone is talking about right now" />
-    <meta property="og:description" content="AI evals are the thing everyone is talking about right now" />
+    <link rel="canonical" href="https://byterian.github.io/posts/ai-evals/" />
+    <meta property="og:title" content="AI evals are the thing everyone is talking about right now | Saish Sali" />
+    <meta property="og:description" content="An eval is a test for an AI agent that runs a task, possibly with tools and multiple steps, then checks whether the agent did the right thing, using offline suites, online production traces, and a loop that turns failures into new tests." />
     <meta property="og:type" content="article" />
     <meta property="og:image" content="https://byterian.github.io/saish_headshot.jpg" />
     <meta property="og:image:alt" content="Saish Sali" />
-    <meta property="og:url" content="https://byterian.github.io/posts/ai-evals" />
+    <meta property="og:url" content="https://byterian.github.io/posts/ai-evals/" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="AI evals are the thing everyone is talking about right now" />
-    <meta name="twitter:description" content="AI evals are the thing everyone is talking about right now" />
+    <meta name="twitter:title" content="AI evals are the thing everyone is talking about right now | Saish Sali" />
+    <meta name="twitter:description" content="An eval is a test for an AI agent that runs a task, possibly with tools and multiple steps, then checks whether the agent did the right thing, using offline suites, online production traces, and a loop that turns failures into new tests." />
     <meta name="twitter:image" content="https://byterian.github.io/saish_headshot.jpg" />
     <meta name="twitter:image:alt" content="Saish Sali" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Saish Sali","jobTitle":"Senior Software Engineer","worksFor":{"@type":"Organization","name":"Netflix"},"url":"https://byterian.github.io/","image":"https://byterian.github.io/saish_headshot.jpg","sameAs":["https://www.linkedin.com/in/saishsali"],"subjectOf":[{"@type":"BlogPosting","headline":"Democratizing Machine Learning at Netflix: Building the Model Lifecycle Graph","url":"https://netflixtechblog.com/democratizing-machine-learning-at-netflix-building-the-model-lifecycle-graph-5cc6d5828bb1","datePublished":"2026-05-04","author":{"@type":"Person","name":"Saish Sali"}},{"@type":"NewsArticle","headline":"Netflix Introduces ‘Model Lifecycle Graph’ to Scale Enterprise Machine Learning","url":"https://www.infoq.com/news/2026/05/netflix-ml-graph/","datePublished":"2026-05-11"},{"@type":"CreativeWork","name":"Intelligent assignment of virtual machines to compute only or hyper converged nodes","identifier":"US 10,831,525 B2","url":"https://patents.google.com/patent/US10831525B2/en","datePublished":"2020-11-10"},{"@type":"VideoObject","name":"Building the Model Lifecycle Graph","url":"https://www.youtube.com/watch?v=x3n2C7V6NII","description":"Data Streaming Summit 2026 talk on Netflix’s Model Lifecycle Graph.","uploadDate":"2026-10-08"}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"AI evals are the thing everyone is talking about right now","datePublished":"2026-12-19","author":{"@type":"Person","name":"Saish Sali","url":"https://byterian.github.io/"},"image":"https://byterian.github.io/saish_headshot.jpg","mainEntityOfPage":"https://byterian.github.io/posts/ai-evals/"}</script>
     <script>
       (function () {
         var configured = "https://byterian.github.io"
         var base = configured || window.location.origin
-        var path = window.location.pathname.replace(/\/$/, '') || '/'
-        var page = base.replace(/\/$/, '') + (path === '/' ? '/' : path)
+        var path = window.location.pathname || '/'
+        if (path !== '/' && path.slice(-1) !== '/' && !/\.[A-Za-z0-9]+$/.test(path)) {
+          path += '/'
+        }
+        var page = base.replace(/\/$/, '') + path
         var image = base.replace(/\/$/, '') + '/saish_headshot.jpg'
         function setLink(rel, href) {
           var node = document.querySelector('link[rel="' + rel + '"]')
